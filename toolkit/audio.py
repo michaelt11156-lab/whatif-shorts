@@ -42,7 +42,7 @@ def narrate(lines, outdir=".", model_dir=os.path.expanduser("~/kokoro"), speed=1
         out, t, sents = [], 0.0, []
         for j, p in enumerate(parts):
             if SHOUT.match(p):
-                s = np.zeros(int(0.6 * SR)); sr = SR; shout = True
+                sr = 24000; s = np.zeros(int(0.6 * sr)); shout = True  # match Kokoro rate
             else:
                 s, sr = k.create(p, voice=st, speed=speed, lang="en-us"); shout = False
                 nz = np.where(np.abs(s) > 0.01)[0]; s = s[max(0, nz[0] - 220): nz[-1] + 1500]
