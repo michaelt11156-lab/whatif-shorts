@@ -4,6 +4,7 @@ import cairocffi as cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import town as TW
 from town import *
+from fx import *
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 FPS = 30
@@ -169,8 +170,12 @@ def crowd_chars(cam, t, n=12, speed=3.0, y_far=16, y_near=-1.0, seed=2, trail=Fa
         chars.append((1.0, fn, (x, y, 0)))
     return chars
 
-def draw_chars(ctx, cam, chars):
+def draw_chars(ctx, cam, chars, near=1.4, full=2.4):
+    """Draw (alpha, fn, pos) entries back to front. Anyone closer than `near` m to the camera is skipped and
+    fades in up to `full` m, so crowds rushing at the lens never fill the frame with a giant clipped body."""
     for alpha, fn, pos in sorted(chars, key=lambda c: -cam.depth(c[2])):
+        alpha = alpha * near_alpha(cam, pos, near, full)
+        if alpha <= 0.01: continue
         cp = []; fn(cp)
         if alpha >= 0.999: draw_polys(ctx, cam, cp)
         else:
@@ -190,8 +195,17 @@ def speed_streaks(ctx, cam, pts, t, dirx=-1, diry=-0.15, a=1.0):
             ctx.set_source_rgba(1, 1, 1, 0.75 * a); ctx.set_line_width(rnd.uniform(4, 10))
             ctx.move_to(px - dirx * s * 0.35, py + oy); ctx.line_to(px - dirx * s * 0.35 + dirx * L, py + oy + diry * L); ctx.stroke()
 
-def sign_text(ctx, cam, P, text, size_m, color='#FFFFFF', outline='#2B2B2B'):
+def sign_text(ctx, cam, P, text, size_m, color='#FFFFFF', outline='#2B2B2B', plate=False):
+    """Text on a sign at world point P. Call it AFTER draw_chars so passers-by never hide it;
+    plate=True adds a dark rounded backing so it reads over people, sky or busy walls."""
     x, y = cam.proj(P); sz = cam.scale_at(P) * size_m
+    if plate:
+        ctx.save(); ctx.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(sz)
+        tw = min(960, ctx.text_extents(text)[4]); ctx.restore()
+        pw, ph, r = tw + sz * 0.8, sz * 1.35, sz * 0.3; x0, y0 = x - pw / 2, y - ph / 2 + sz * 0.05
+        ctx.new_sub_path(); ctx.arc(x0 + pw - r, y0 + r, r, -math.pi / 2, 0); ctx.arc(x0 + pw - r, y0 + ph - r, r, 0, math.pi / 2)
+        ctx.arc(x0 + r, y0 + ph - r, r, math.pi / 2, math.pi); ctx.arc(x0 + r, y0 + r, r, math.pi, 1.5 * math.pi); ctx.close_path()
+        ctx.set_source_rgba(0.1, 0.1, 0.14, 0.72); ctx.fill()
     caption_text(ctx, text.split(), x, y, sz, outline=max(2, sz * 0.08))
 
 # ------------------------------------------------ shots
@@ -375,7 +389,9 @@ def shot_outro(ctx, t):
     char_shadows(ctx, cam, chars); draw_chars(ctx, cam, chars)
     TW.TINT[:] = [1, 1, 1]
 
-# scene -> list of shots split at sentence boundaries
+# scene -> list of shots. Cuts land on sentence boundaries; if a scene lists more shots than it has
+# sentences, scene_cuts() splits the longest stretch at the word nearest its middle (pacing: a cut every 2-3 s).
+# Listing the same shot function twice in a row continues it across the cut (its clock keeps running).
 PLAN = [
     [shot_street_wide, shot_crowd_rush],
     [shot_mail, shot_bakery],
@@ -387,31 +403,48 @@ PLAN = [
     [shot_outro],
 ]
 
-def make_scene(si):
+OUTRO = len(PLAN) - 1
+OUTRO_WORDS = [('Follow', 0.25), ('for', 0.55), ('a', 0.7), ('new', 0.85), ('WHAT', 1.05), ('IF', 1.3), ('every', 1.55), ('day!', 1.8)]
+
+def scene_cuts(si):
     sb = sent_bounds(si)
     cuts = [0.0] + [sb[k][1] + 0.12 for k in range(len(sb) - 1)]
-    shots = PLAN[si]
+    words = [w for w in WORDS if w[0] == si]
+    while len(cuts) < len(PLAN[si]):
+        bounds = cuts + [DUR[si]]
+        k = max(range(len(cuts)), key=lambda i: bounds[i + 1] - bounds[i])
+        mid = (bounds[k] + bounds[k + 1]) / 2
+        cand = [w[1] for w in words if bounds[k] + 0.8 < w[1] < bounds[k + 1] - 0.8]
+        if not cand: break
+        cuts.insert(k + 1, round(min(cand, key=lambda x: abs(x - mid)) - 0.05, 3))
+    return cuts[:len(PLAN[si])]
+
+def make_scene(si):
+    cuts = scene_cuts(si); shots = PLAN[si]
     def fn(ctx, t):
         k = 0
-        for i, c in enumerate(cuts[:len(shots)]):
+        for i, c in enumerate(cuts):
             if t >= c: k = i
-        shots[k](ctx, t - cuts[k] if len(shots) > 1 and shots[0] is not shots[-1] else t)
-        if si == 7:
-            seq = [('Follow', 0.25), ('for', 0.55), ('a', 0.7), ('new', 0.85), ('WHAT', 1.05), ('IF', 1.3), ('every', 1.55), ('day!', 1.8)]
-            cur = [s for s in seq if s[1] <= t]
+        j = k
+        while j > 0 and shots[j - 1] is shots[k]: j -= 1
+        shots[k](ctx, t - cuts[j])
+        if si == OUTRO:
+            cur = [s for s in OUTRO_WORDS if s[1] <= t]
             if cur: caption_text(ctx, [cur[-1][0]], W / 2, 1110, 90 if cur[-1][0] in ('WHAT', 'IF') else 68, pop=back(prog(t, cur[-1][1], cur[-1][1] + 0.12)), outline=8)
         else:
             caption(ctx, si, t)
     return fn
 
 SCENES = [(make_scene(i), DUR[i]) for i in range(len(META))]
-CUT_TIMES = []
+OFFSETS, CUT_TIMES, SHOT_SPANS = [], [], []   # SHOT_SPANS: (scene, shot, start, end) in video time
 _off = 0
 for si in range(len(META)):
-    sb = sent_bounds(si)
-    CUT_TIMES.append(round(_off, 2))
-    for k in range(len(sb) - 1): CUT_TIMES.append(round(_off + sb[k][1] + 0.12, 2))
+    OFFSETS.append(round(_off, 3)); cs = scene_cuts(si)
+    for k, c in enumerate(cs):
+        CUT_TIMES.append(round(_off + c, 3))
+        SHOT_SPANS.append((si, k, round(_off + c, 3), round(_off + (cs[k + 1] if k + 1 < len(cs) else DUR[si]), 3)))
     _off += DUR[si]
+TOTAL = round(_off, 3)
 
 def render_scene(i):
     fn, dur = SCENES[i]; n = int(round(dur * FPS))
@@ -429,7 +462,31 @@ def render_scene(i):
 def still(i, t, path):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf); SCENES[i][0](ctx, t); surf.write_to_png(path)
 
+def frame(i, t):
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf); SCENES[i][0](ctx, t); return surf
+
+def still(i, t, path): frame(i, t).write_to_png(path)
+
+def sheet(path, cols=6, scale=0.25):
+    """Contact sheet of every shot at its start, middle and end, labelled, for checking before the full render."""
+    picks = []
+    for si, k, a, b in SHOT_SPANS:
+        o = OFFSETS[si]
+        for tt in (a + 0.3, (a + b) / 2, b - 0.15): picks.append((si, k, tt - o))
+    cw, ch = int(W * scale), int(H * scale); rows = (len(picks) + cols - 1) // cols
+    out = cairo.ImageSurface(cairo.FORMAT_ARGB32, cols * cw, rows * ch); oc = cairo.Context(out)
+    oc.set_source_rgb(0, 0, 0); oc.paint()
+    for n, (si, k, t) in enumerate(picks):
+        oc.save(); oc.translate((n % cols) * cw, (n // cols) * ch); oc.scale(scale, scale)
+        oc.set_source_surface(frame(si, t), 0, 0); oc.paint(); oc.restore()
+        oc.set_source_rgba(0, 0, 0, 0.6); oc.rectangle((n % cols) * cw, (n // cols) * ch, 120, 26); oc.fill()
+        oc.set_source_rgb(1, 1, 0); oc.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); oc.set_font_size(18)
+        oc.move_to((n % cols) * cw + 6, (n // cols) * ch + 20); oc.show_text(f's{si}.{k} t{t:.1f}')
+    out.write_to_png(path)
+
 if __name__ == '__main__':
-    if sys.argv[1] == 'still': still(int(sys.argv[2]), float(sys.argv[3]), sys.argv[4])
-    elif sys.argv[1] == 'cuts': print(CUT_TIMES, round(sum(DUR), 2))
-    else: render_scene(int(sys.argv[1]))
+    cmd = sys.argv[1]
+    if cmd == 'still': still(int(sys.argv[2]), float(sys.argv[3]), sys.argv[4])
+    elif cmd == 'sheet': sheet(sys.argv[2] if len(sys.argv) > 2 else 'sheet.png')
+    elif cmd == 'cuts': print(json.dumps({'cuts': CUT_TIMES, 'offsets': OFFSETS, 'total': TOTAL, 'shots': SHOT_SPANS}))
+    else: render_scene(int(cmd))

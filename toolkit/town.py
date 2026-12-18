@@ -26,6 +26,15 @@ class Cam:
     def depth(self, P): return self.cam(P)[2]
     def scale_at(self, P): return self.f / max(self.cam(P)[2], 0.05)
 
+def lerp_(a, b, t): return a + (b - a) * t
+
+def near_alpha(cam, P, near=1.4, full=2.4):
+    """Opacity for something at world point P: 0 when it is closer than `near` metres to the camera
+    (it would fill/clip the frame), fading up to 1 at `full` metres. Used by draw_chars."""
+    d = cam.depth(P)
+    if d <= near: return 0.0
+    return min(1.0, (d - near) / (full - near))
+
 def rot_x(p, a):
     c, s = math.cos(a), math.sin(a); return (p[0], p[1] * c - p[2] * s, p[1] * s + p[2] * c)
 def rot_z(p, a):
@@ -227,11 +236,20 @@ def face_decal(mood='happy', blink=0.0, eyes_only=False):
     return d
 
 def character(polys, cam, look, pos, yaw=0.0, phase=0.0, walk=0.0, tilt=0.0, wave=0.0, mood='happy', blink=0.0,
-              alpha=1.0, group=None, lift=0.0, arms_up=0.0):
+              alpha=1.0, group=None, lift=0.0, arms_up=0.0, fly=0.0, fly_arm=1):
+    """fly (0..1): flying pose. Leans forward, legs trail behind, right arm reaches straight up.
+    Combine with lift (height in metres) and a small phase for a gentle leg flutter.
+    fly_arm: which arm is raised, 1 = the character's right, -1 = left. In side views raise the arm on the
+    side away from the camera, or it covers the face."""
+    if fly > 0: tilt = tilt + 0.3 * fly
     R = T(pos, yaw, tilt, lift)
     sw = math.sin(phase) * 0.7 * walk
     # legs
-    for side, a in ((-1, sw), (1, -sw)):
+    legs = ((-1, sw), (1, -sw))
+    if fly > 0:
+        fl = math.sin(phase) * 0.12
+        legs = ((-1, lerp_(sw, 0.5 + fl, fly)), (1, lerp_(-sw, 0.35 - fl, fly)))
+    for side, a in legs:
         piv = (side * 0.13, 0, 0.62)
         f = chain(R, piv, lambda p, a=a: rot_x(add(p, (0, 0, -0.62)), a))
         box(polys, cam, (0.24, 0.26, 0.62), f, look.pants, alpha=alpha, group=group, colors={'bottom': look.shoes})
@@ -247,6 +265,8 @@ def character(polys, cam, look, pos, yaw=0.0, phase=0.0, walk=0.0, tilt=0.0, wav
         roll = 0.0
         if side == 1 and wave > 0: ang = 0; roll = -2.6 + 0.35 * math.sin(wave)
         if arms_up > 0: ang = 0; roll = side * 2.8 * arms_up * -1 if side == 1 else 2.8 * arms_up
+        if fly > 0 and arms_up <= 0 and not (side == 1 and wave > 0):
+            ang = lerp_(ang, -3.0 if side == fly_arm else 0.35, fly); roll = 0.0
         def fa(p, ang=ang, roll=roll):
             q = add(p, (0, 0, -0.56)); q = rot_x(q, ang); q = rot_y(q, roll); return q
         box(polys, cam, (0.2, 0.24, 0.56), chain(R, piv, fa), look.shirt, alpha=alpha, group=group)
@@ -323,6 +343,25 @@ def caption_text(ctx, words, x, y, size, pop=1.0, red=None, alpha=1.0, outline=N
             cx += wd + space
     ctx.pop_group_to_source(); ctx.paint_with_alpha(alpha)
     ctx.restore()
+
+def wrap_words(ctx, words, size, max_w):
+    """Split words into lines no wider than max_w px at this font size (Poppins Bold)."""
+    ctx.save(); ctx.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    space = ctx.text_extents(' ')[4]; lines, cur, w = [], [], 0.0
+    for wd in words:
+        ww = ctx.text_extents(wd)[4]
+        if cur and w + space + ww > max_w: lines.append(cur); cur, w = [wd], ww
+        else: w = w + (space if cur else 0) + ww; cur.append(wd)
+    if cur: lines.append(cur)
+    ctx.restore(); return lines
+
+def caption_block(ctx, text, x, y, size, max_w=900, pop=1.0, alpha=1.0, outline=None, red=None, line_gap=1.12):
+    """Multi-line caption: wraps `text` to max_w instead of shrinking it, centred on (x, y) as the first line.
+    Use for pop-up signs and on-screen facts so long text stays big and readable. Returns the block height."""
+    lines = wrap_words(ctx, text.split(), size, max_w)
+    for i, ln in enumerate(lines):
+        caption_text(ctx, ln, x, y + i * size * line_gap, size, pop=pop, alpha=alpha, outline=outline, red=red)
+    return len(lines) * size * line_gap
 
 def sparkle(ctx, x, y, r, a=1.0, color=(1, 0.97, 0.7)):
     if a <= 0 or r <= 0: return
