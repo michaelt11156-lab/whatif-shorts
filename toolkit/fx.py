@@ -159,3 +159,68 @@ def hook_text(ctx, text, t, dur=2.8, y=300, size=92, max_w=940):
     s = 1.0 + 0.03 * math.sin(t * 9)
     for i, ln in enumerate(lines):
         caption_text(ctx, ln, W / 2, y + i * lh, size * s, alpha=a, outline=size * 0.1)
+
+# ------------------------------------------------ versus episodes (fictional-character power scaling)
+# The fighters are ORIGINAL corner stand-ins (red vs blue sparring gear). Never draw a real character's
+# look (hair, outfit, colors, marks, weapons, signature poses): names live only in narration, captions and cards.
+from town import Look
+CORNER_A = Look('#B71C1C', '#E53935', '#2B2B2B', style='beanie', skin='#E8B48F', shoes='#1E1E1E')   # red corner
+CORNER_B = Look('#0D47A1', '#1E88E5', '#2B2B2B', style='beanie', skin='#C68B5E', shoes='#1E1E1E')   # blue corner
+
+def _panel(ctx, x, y, w, h, r=28, col=(0.08, 0.09, 0.14), a=0.88):
+    ctx.new_sub_path(); ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0); ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi); ctx.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); ctx.close_path()
+    ctx.set_source_rgba(*col, a); ctx.fill()
+
+def vs_title(ctx, name_a, name_b, t, t0=0.0, y=300):
+    """'NAME A  VS  NAME B' slam-in banner (red left, blue right). Works as the frame-0 hook too (t0=0 shows it fully at once)."""
+    p = 1.0 if t0 <= 0 else _back(_prog(t, t0, t0 + 0.25))
+    if p <= 0.01: return
+    for col, x0 in (((0.85, 0.15, 0.15), 0), ((0.12, 0.45, 0.9), W / 2)):
+        ctx.set_source_rgba(*col, 0.92); ctx.move_to(x0, y - 90); ctx.line_to(x0 + W / 2 + 30, y - 90); ctx.line_to(x0 + W / 2 - 30, y + 90); ctx.line_to(x0 - 60, y + 90); ctx.close_path(); ctx.fill()
+    caption_block(ctx, name_a, W * 0.22, y - (30 if len(name_a) > 9 else 0), 60, max_w=380, pop=p, outline=7)
+    caption_block(ctx, name_b, W * 0.78, y - (30 if len(name_b) > 9 else 0), 60, max_w=380, pop=p, outline=7)
+    caption_text(ctx, ['VS'], W / 2, y, 120 * p, pop=1.0, outline=12)
+
+def tale_of_tape(ctx, t, t0, name_a, name_b, rows, y=230, row_h=118):
+    """Stat card. rows: [(label, value_a, value_b, edge)] with edge 'a', 'b' or '=' (who wins that stat, per the research).
+    Rows reveal one by one (0.35 s apart) so a 'tick' can follow each. Values are short strings like 'MOUNTAIN+' or 'MACH 5'."""
+    k = _prog(t, t0, t0 + 0.2)
+    if k <= 0: return
+    h = 150 + row_h * len(rows); _panel(ctx, 50, y - 70, W - 100, h, a=0.88 * k)
+    caption_text(ctx, [name_a], W * 0.3, y, 54, outline=6, red=None); caption_text(ctx, [name_b], W * 0.7, y, 54, outline=6)
+    for i, (lab, va, vb, edge) in enumerate(rows):
+        p = _back(_prog(t, t0 + 0.3 + 0.35 * i, t0 + 0.55 + 0.35 * i))
+        if p <= 0.01: continue
+        yy = y + 120 + i * row_h
+        caption_text(ctx, [lab], W / 2, yy - 34, 38, pop=p, outline=4)
+        for v, xx, side in ((va, W * 0.27, 'a'), (vb, W * 0.73, 'b')):
+            win = edge == side
+            if win:
+                ctx.set_source_rgba(0.98, 0.83, 0.15, 0.9 * p); ctx.rectangle(xx - 190, yy - 4, 380, 66); ctx.fill()
+            caption_text(ctx, [v], xx, yy + 30, 50, pop=p, outline=5)
+
+def power_ladder(ctx, t, t0, tiers, ia, ib, name_a, name_b, x=W / 2, y_top=330, y_bot=1500):
+    """Vertical power-scale ladder. tiers: bottom->top labels (e.g. ['BUILDING', 'CITY', 'MOUNTAIN', 'CONTINENT', 'PLANET']).
+    ia/ib: index (float ok, e.g. 2.5 = between) where each fighter's best canon feat lands. Markers climb into place."""
+    k = _prog(t, t0, t0 + 0.2)
+    if k <= 0: return
+    n = len(tiers); step = (y_bot - y_top) / max(1, n - 1)
+    _panel(ctx, x - 190, y_top - 70, 380, y_bot - y_top + 140, a=0.85 * k)
+    for i, lab in enumerate(tiers):
+        yy = y_bot - i * step
+        ctx.set_source_rgba(1, 1, 1, 0.35 * k); ctx.rectangle(x - 150, yy - 2, 300, 4); ctx.fill()
+        caption_text(ctx, [lab], x, yy - 26, 44, alpha=k, outline=5)
+    for idx, nm, col, side in ((ia, name_a, (0.9, 0.2, 0.2), -1), (ib, name_b, (0.15, 0.5, 0.95), 1)):
+        c = _ease(_prog(t, t0 + 0.3, t0 + 1.6)); yy = y_bot - idx * step * c
+        mx = x + side * 300
+        ctx.set_source_rgba(*col, 1); ctx.move_to(x + side * 170, yy); ctx.line_to(x + side * 215, yy - 34); ctx.line_to(x + side * 215, yy + 34); ctx.close_path(); ctx.fill()
+        caption_block(ctx, nm, mx, yy - 10, 44, max_w=230, outline=5)
+
+def health_bars(ctx, name_a, name_b, ha, hb, y=170):
+    """Fighting-game style bars (ha/hb 0..1) to show the fight swinging as the feats are compared."""
+    for side, nm, h, col in ((-1, name_a, ha, (0.9, 0.2, 0.2)), (1, name_b, hb, (0.15, 0.5, 0.95))):
+        x0 = W / 2 + side * 40; w = 420
+        ctx.set_source_rgba(0, 0, 0, 0.7); ctx.rectangle(x0 if side > 0 else x0 - w, y, w, 46); ctx.fill()
+        ctx.set_source_rgba(*col, 1); ww = w * _clamp(h); ctx.rectangle(x0 if side > 0 else x0 - ww, y + 6, ww, 34); ctx.fill()
+        caption_text(ctx, [nm], x0 + side * w / 2, y + 90, 40, outline=5)
