@@ -25,7 +25,7 @@ def main(video):
     check(v['codec_name'] == 'h264' and (v['width'], v['height']) == (1080, 1920), f"video h264 1080x1920 (got {v['codec_name']} {v['width']}x{v['height']})")
     check(v['r_frame_rate'] == '30/1', f"30 fps (got {v['r_frame_rate']})")
     check(bool(a) and a[0]['codec_name'] == 'aac', 'AAC audio track present')
-    check(35 <= dur <= 59, f'duration {dur:.1f} s is within 35-59 s')
+    check(24 <= dur <= 46, f'duration {dur:.1f} s is within 24-46 s (target 28-38 s)')
 
     # loudness: approved mix lands near -16 LUFS integrated with peaks under -1 dBTP
     lo = sh('ffmpeg', '-hide_banner', '-nostats', '-i', video, '-af', 'ebur128=peak=true', '-f', 'null', '-').stderr

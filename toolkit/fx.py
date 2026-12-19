@@ -1,13 +1,13 @@
 """Reusable effects for What If Shorts episodes (import after town: `from fx import *`).
 
 Power effects:  flyer, fly_glow, air_shadows, wind_lines, dust_puff, burst, ghost
-Pop-ups/facts:  popup, counter, thermometer
+Pop-ups/facts:  popup, counter, thermometer, hook_text (the on-screen hook for the first seconds)
 Places/moods:   cloud_puff, high_sky, frost
 Each one is plain cairo on top of town.py, so it keeps the approved blocky look.
 """
 import math, random
 import cairocffi as cairo
-from town import W, H, rgb, character, caption_text, caption_block, sparkle, ground_shadow
+from town import W, H, rgb, character, caption_text, caption_block, sparkle, ground_shadow, wrap_words
 
 def _clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
 def _prog(t, a, b): return _clamp((t - a) / (b - a))
@@ -145,3 +145,17 @@ def frost(ctx, k):
     for _ in range(50):
         x, y = rnd.choice([(rnd.uniform(0, 150), rnd.uniform(0, H)), (rnd.uniform(W - 150, W), rnd.uniform(0, H)), (rnd.uniform(0, W), rnd.uniform(0, 140))])
         sparkle(ctx, x, y, rnd.uniform(10, 26) * k, 0.8 * k, color=(1, 1, 1))
+
+def hook_text(ctx, text, t, dur=2.8, y=300, size=92, max_w=940):
+    """The on-screen text hook: full size on the very FIRST frame (no pop-in, frame 0 is what the feed shows),
+    a gentle pulse, gone by `dur`. 3-6 words that ADD to the narration (a stake or a number), e.g.
+    'HIS LEGS WOULD SNAP' over 'What if everybody piloted a giant robot?'. Draw it last, above everything."""
+    if t >= dur: return
+    a = 1.0 - _prog(t, dur - 0.25, dur)
+    lines = wrap_words(ctx, text.split(), size, max_w)
+    pad = 26; lh = size * 1.12; bh = len(lines) * lh + pad
+    ctx.set_source_rgba(0.98, 0.83, 0.15, 0.95 * a)
+    ctx.rectangle(W / 2 - max_w / 2 - pad, y - size * 0.75, max_w + 2 * pad, bh); ctx.fill()
+    s = 1.0 + 0.03 * math.sin(t * 9)
+    for i, ln in enumerate(lines):
+        caption_text(ctx, ln, W / 2, y + i * lh, size * s, alpha=a, outline=size * 0.1)

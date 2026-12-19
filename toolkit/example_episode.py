@@ -403,7 +403,8 @@ PLAN = [
     [shot_outro],
 ]
 
-OUTRO = len(PLAN) - 1
+# The old spoken 'Follow for a new what if' closer gets its own captions; a loop-back question ending uses normal captions.
+OUTRO = len(PLAN) - 1 if META[-1]['sents'][0]['text'].startswith('Follow') else -1
 OUTRO_WORDS = [('Follow', 0.25), ('for', 0.55), ('a', 0.7), ('new', 0.85), ('WHAT', 1.05), ('IF', 1.3), ('every', 1.55), ('day!', 1.8)]
 
 def scene_cuts(si):
