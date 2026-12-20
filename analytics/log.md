@@ -32,3 +32,10 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-20 am | 05 everyone can fly | 1025 | 49% | 50.8% | 11 | 0 | 0 | 2 |
 
 2026-12-20 morning note (ep 11): Windsor 14-day read (fresh, no cache) is unchanged from last night and still lists only 01-05 (06-10 not reported yet). Applied: anime topic (ep 02's best avg viewed), number-led lines (70,000 counter, tier ladder), hook 1.6 s with on-screen stake ("CONTINENT LEVEL vs SMALL TOWN"), "Here's the problem:" twist, 37.8 s, loop question ending; new arena (bright midday hilltop ring vs ep 08's night stadium), music seed 11, BOOM! gag with impact.
+| 2026-12-20 pm | 01 never cut your hair | 1380 | 54% | 67.6% | 21 | 0 | 0 | 1 |
+| 2026-12-20 pm | 02 run like an anime ninja | 1071 | 46% | 73.7% | 15 | 0 | 0 | 2 |
+| 2026-12-20 pm | 03 everyone turns invisible | 1192 | 51% | 65.2% | 9 | 0 | 0 | 1 |
+| 2026-12-20 pm | 04 carry a giant anime sword | 1087 | 43% | 65.1% | 12 | 0 | 0 | 3 |
+| 2026-12-20 pm | 05 everyone can fly | 1025 | 49% | 50.8% | 11 | 0 | 0 | 2 |
+
+2026-12-20 afternoon note (ep 12): Windsor 14-day read (cache ~3.8 h old) unchanged, still only 01-05 (06-11 not reported yet). Applied: ep 01's personal everyday premise (best engaged%) and ep 02's fast number-led pacing (best avg viewed); avoided ep 05's slow flying setup. Hook 1.8 s with on-screen stake ("CAR vs. SPINE: WHO BREAKS?"), "science has bad news" tease by 4 s, "Bad news:" twist, counters for 4,354 LB car and 1,370 LB spine crush point plus a 3X bar chart, 36.4 s, loop question ending; new morning parking-lot opening, HEAVE! gag with whoosh+thud, music seed 12.
