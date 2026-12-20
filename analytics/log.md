@@ -25,3 +25,10 @@ One line per video, added by each run (Windsor youtube data, 14-day window). eng
 Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%, 66% at 50%, 52% at 80%, 44% at 90%, 21% at 100%.
 
 2026-12-19 evening note (ep 10): fresh Windsor read now includes episodes 04 and 05. Ep 05 (fly) has the weakest avg viewed (50.8%), ep 04 (sword) the weakest engaged% (43%) but the most subs (3). Best engaged% is still ep 01 (54%, personal everyday premise); best avg viewed ep 02 (73.7%, fast anime trope). Applied: anime trope with an everyday personal angle (screaming to power up), hook 1.8 s with an on-screen stake ("20 MINUTES OF SCREAMING = ?"), "physics has bad news" tease by 4 s, 34.0 s, "Science says no:" twist, counters on every number, loop question ending, new gag sound (impact+short whoosh on AAAAH!), dusk-purple opening, music seed 10.
+| 2026-12-20 am | 01 never cut your hair | 1380 | 54% | 67.6% | 21 | 0 | 0 | 1 |
+| 2026-12-20 am | 02 run like an anime ninja | 1071 | 46% | 73.7% | 15 | 0 | 0 | 2 |
+| 2026-12-20 am | 03 everyone turns invisible | 1192 | 51% | 65.2% | 9 | 0 | 0 | 1 |
+| 2026-12-20 am | 04 carry a giant anime sword | 1087 | 43% | 65.1% | 12 | 0 | 0 | 3 |
+| 2026-12-20 am | 05 everyone can fly | 1025 | 49% | 50.8% | 11 | 0 | 0 | 2 |
+
+2026-12-20 morning note (ep 11): Windsor 14-day read (fresh, no cache) is unchanged from last night and still lists only 01-05 (06-10 not reported yet). Applied: anime topic (ep 02's best avg viewed), number-led lines (70,000 counter, tier ladder), hook 1.6 s with on-screen stake ("CONTINENT LEVEL vs SMALL TOWN"), "Here's the problem:" twist, 37.8 s, loop question ending; new arena (bright midday hilltop ring vs ep 08's night stadium), music seed 11, BOOM! gag with impact.
