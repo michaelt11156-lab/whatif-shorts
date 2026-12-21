@@ -57,3 +57,12 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-21 am | 07 everyone can shrink | 1015 | 49% | 67.5% | 7 | 0 | 0 | 0 |
 
 2026-12-21 morning note (ep 14): fresh Windsor 14-day read (no cache) is unchanged from last night and still lists only 01-07 (08-13 not reported yet, so neither versus episode has data). Best engaged% still ep 01 (54%), best avg viewed ep 02 (70.6%, fast anime trope); worst ep 06 (43.3%, big-spectacle setup). Applied: big-name anime debate (Naruto vs Ichigo), hook 1.8 s with on-screen stake ("PLANET vs. SOLAR SYSTEM") over both corners squaring off, number/tier-led lines (chapter 698, 5-B vs 4-B ladder, light-speed counter), "Here's the problem:" twist, 37.7 s, loop question ending matched to frame 0; new arena (rooftop ring at sunset), music seed 14, CLASH! gag with impact + short whoosh.
+| 2026-12-21 pm | 01 never cut your hair | 1387 | 54% | 67.5% | 21 | 0 | 0 | 1 |
+| 2026-12-21 pm | 02 run like an anime ninja | 1219 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-21 pm | 03 everyone turns invisible | 1197 | 51% | 65.2% | 9 | 0 | 0 | 1 |
+| 2026-12-21 pm | 04 carry a giant anime sword | 1103 | 42% | 65.3% | 12 | 0 | 0 | 3 |
+| 2026-12-21 pm | 05 everyone can fly | 1055 | 49% | 51.6% | 11 | 0 | 0 | 2 |
+| 2026-12-21 pm | 06 pilot a giant battle robot | 1009 | 45% | 43.3% | 9 | 0 | 0 | 0 |
+| 2026-12-21 pm | 07 everyone can shrink | 1015 | 49% | 67.5% | 7 | 0 | 0 | 0 |
+
+2026-12-21 afternoon note (ep 15): Windsor 14-day read (cache ~3.8 h old) unchanged, still only 01-07 (08-14 not reported yet). Best engaged% ep 01 (54%, personal everyday premise), best avg viewed ep 02 (70.6%, fast number-led), worst ep 06 (43.3%, slow big-spectacle setup). Applied: personal everyday stake (a beach trip), frame 0 mid-action (hero ripping out of a teleport beam onto a beach) with on-screen number stake ("LANDING AT 1,600 MPH"), "physics has bad news" tease by ~5 s, "Science says no:" twist, counters (795 MPH [1,279 KM/H] town spin at 40 deg N, 1,600 MPH [2,570 KM/H] landing) and a 2X-speed-of-sound fact (761 mph), 32.9 s, loop question ending matched to frame 0. Variety: night town + midday beach palette, overhead and space/globe shots (new camera styles), ZAP! gag with zip + sparkle, music seed 15. Sources: Almanac (795 mph at 40 deg), Space.com (1,037 mph equator), Live Science (761 mph sound).
