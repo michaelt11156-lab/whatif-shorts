@@ -39,3 +39,12 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-20 pm | 05 everyone can fly | 1025 | 49% | 50.8% | 11 | 0 | 0 | 2 |
 
 2026-12-20 afternoon note (ep 12): Windsor 14-day read (cache ~3.8 h old) unchanged, still only 01-05 (06-11 not reported yet). Applied: ep 01's personal everyday premise (best engaged%) and ep 02's fast number-led pacing (best avg viewed); avoided ep 05's slow flying setup. Hook 1.8 s with on-screen stake ("CAR vs. SPINE: WHO BREAKS?"), "science has bad news" tease by 4 s, "Bad news:" twist, counters for 4,354 LB car and 1,370 LB spine crush point plus a 3X bar chart, 36.4 s, loop question ending; new morning parking-lot opening, HEAVE! gag with whoosh+thud, music seed 12.
+| 2026-12-20 eve | 01 never cut your hair | 1387 | 54% | 67.5% | 21 | 0 | 0 | 1 |
+| 2026-12-20 eve | 02 run like an anime ninja | 1219 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-20 eve | 03 everyone turns invisible | 1197 | 51% | 65.2% | 9 | 0 | 0 | 1 |
+| 2026-12-20 eve | 04 carry a giant anime sword | 1103 | 42% | 65.3% | 12 | 0 | 0 | 3 |
+| 2026-12-20 eve | 05 everyone can fly | 1055 | 49% | 51.6% | 11 | 0 | 0 | 2 |
+| 2026-12-20 eve | 06 pilot a giant battle robot | 1009 | 45% | 43.3% | 9 | 0 | 0 | 0 |
+| 2026-12-20 eve | 07 everyone can shrink | 1015 | 49% | 67.5% | 7 | 0 | 0 | 0 |
+
+2026-12-20 evening note (ep 13): fresh Windsor read (no cache) now includes 06 and 07. Ep 06 (giant robot) is the new worst: 43.3% avg viewed, 45% engaged, 0 subs; ep 07 (shrink) holds 67.5% avg viewed. Best engaged% still ep 01 (54%, personal everyday premise); best avg viewed ep 02 (70.6%, fast anime trope). Big-spectacle premises (fly, robot) retain worst, so this one is a small everyday anime trope with a personal stake (toast run to school). Applied: hook 1.9 s with frame-0 near-collision and on-screen number stake ("1 SLICE = HOW MANY MILES?"), "science has bad news" tease by 4 s, "Bad news:" twist, counters (64 CAL, 0.64 MI [1.0 KM], 60% of air via mouth), 37.4 s, loop question ending matched to frame 0; new sunrise palette, side-tracking camera, CRUNCH! gag (impact + munch/boing/thud), music seed 13.
