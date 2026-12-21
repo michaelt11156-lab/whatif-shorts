@@ -48,3 +48,12 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-20 eve | 07 everyone can shrink | 1015 | 49% | 67.5% | 7 | 0 | 0 | 0 |
 
 2026-12-20 evening note (ep 13): fresh Windsor read (no cache) now includes 06 and 07. Ep 06 (giant robot) is the new worst: 43.3% avg viewed, 45% engaged, 0 subs; ep 07 (shrink) holds 67.5% avg viewed. Best engaged% still ep 01 (54%, personal everyday premise); best avg viewed ep 02 (70.6%, fast anime trope). Big-spectacle premises (fly, robot) retain worst, so this one is a small everyday anime trope with a personal stake (toast run to school). Applied: hook 1.9 s with frame-0 near-collision and on-screen number stake ("1 SLICE = HOW MANY MILES?"), "science has bad news" tease by 4 s, "Bad news:" twist, counters (64 CAL, 0.64 MI [1.0 KM], 60% of air via mouth), 37.4 s, loop question ending matched to frame 0; new sunrise palette, side-tracking camera, CRUNCH! gag (impact + munch/boing/thud), music seed 13.
+| 2026-12-21 am | 01 never cut your hair | 1387 | 54% | 67.5% | 21 | 0 | 0 | 1 |
+| 2026-12-21 am | 02 run like an anime ninja | 1219 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-21 am | 03 everyone turns invisible | 1197 | 51% | 65.2% | 9 | 0 | 0 | 1 |
+| 2026-12-21 am | 04 carry a giant anime sword | 1103 | 42% | 65.3% | 12 | 0 | 0 | 3 |
+| 2026-12-21 am | 05 everyone can fly | 1055 | 49% | 51.6% | 11 | 0 | 0 | 2 |
+| 2026-12-21 am | 06 pilot a giant battle robot | 1009 | 45% | 43.3% | 9 | 0 | 0 | 0 |
+| 2026-12-21 am | 07 everyone can shrink | 1015 | 49% | 67.5% | 7 | 0 | 0 | 0 |
+
+2026-12-21 morning note (ep 14): fresh Windsor 14-day read (no cache) is unchanged from last night and still lists only 01-07 (08-13 not reported yet, so neither versus episode has data). Best engaged% still ep 01 (54%), best avg viewed ep 02 (70.6%, fast anime trope); worst ep 06 (43.3%, big-spectacle setup). Applied: big-name anime debate (Naruto vs Ichigo), hook 1.8 s with on-screen stake ("PLANET vs. SOLAR SYSTEM") over both corners squaring off, number/tier-led lines (chapter 698, 5-B vs 4-B ladder, light-speed counter), "Here's the problem:" twist, 37.7 s, loop question ending matched to frame 0; new arena (rooftop ring at sunset), music seed 14, CLASH! gag with impact + short whoosh.
