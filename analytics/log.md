@@ -78,3 +78,15 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-21 eve | 10 scream to power up | 1233 | 50% | 78.4% | 8 | 0 | 0 | 1 |
 
 2026-12-21 evening note (ep 16): fresh Windsor 14-day read (no cache) now includes 08-10. New leaders: ep 10 (scream to power up, an anime trope with a personal stake and counters) has the best avg viewed yet, 78.4%, and ep 09 (freeze time) 77.0%; ep 08 (versus) 53% engaged and the 2nd comment ever. Ep 06 (robot) is still the worst at 45.3%. Best engaged% still ep 01 (54%). Applied ep 10's recipe: an anime trope with a personal stake (a hundred-punch rush), number-led lines with a counter on every number, frame 0 mid punch-rush at the lens with on-screen stake ("270 MPH FISTS?!"), hook 2.1 s, "science has bad news" tease by ~5 s, "Plot twist:" reveal, 36.6 s, loop question matched to frame 0. Variety: mint-teal midday park opening, night bedroom, gym, dusk street, night power yard, overhead cyclist grid (new camera style), POW! gag with whoosh+thud, music seed 16. Numbers: Guinness record 490 full-extension punches/min (~8/s); fist 4 ft out and back x100/s = 400 ft/s ~270 mph [434 km/h]; arm ~5.7% of body weight (150 lb man), so at least ~2.4 MW (rough lower-bound estimate) = ~960 sprint cyclists at 2,500 W (UCI); 10 s = ~5,700 kcal, about 3 days at FDA's 2,000-cal guide.
+| 2026-12-22 am | 01 never cut your hair | 1389 | 54% | 67.5% | 21 | 0 | 0 | 1 |
+| 2026-12-22 am | 02 run like an anime ninja | 1220 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-22 am | 03 everyone turns invisible | 1199 | 51% | 65.1% | 9 | 0 | 0 | 1 |
+| 2026-12-22 am | 04 carry a giant anime sword | 1367 | 44% | 61.8% | 13 | 0 | 0 | 3 |
+| 2026-12-22 am | 05 everyone can fly | 1323 | 50% | 64.3% | 15 | 0 | 0 | 2 |
+| 2026-12-22 am | 06 pilot a giant battle robot | 1211 | 45% | 45.3% | 10 | 0 | 0 | 0 |
+| 2026-12-22 am | 07 everyone can shrink | 1134 | 49% | 72.7% | 8 | 0 | 0 | 0 |
+| 2026-12-22 am | 08 versus gojo vs itachi | 1204 | 53% | 70.2% | 15 | 1 | 0 | 1 |
+| 2026-12-22 am | 09 everyone can freeze time | 1111 | 47% | 77.0% | 18 | 1 | 0 | 1 |
+| 2026-12-22 am | 10 scream to power up | 1233 | 50% | 78.4% | 8 | 0 | 0 | 1 |
+
+2026-12-22 morning note (ep 17): fresh Windsor 14-day read (no cache) is unchanged from last night and still lists only 01-10 (11-16 not reported yet). Leaders: ep 10 (78.4% avg viewed) and ep 09 (77.0%); ep 08 (the only versus with data) 53% engaged, 70.2% viewed, 1 comment. Worst still ep 06 (45.3%). Applied: a famous 'strongest human' debate (Toji vs Yoriichi), hook 1.9 s over both corners squaring off with on-screen stake ('LARGE TOWN vs. MULTI-CITY BLOCK'), counters on every number (chapter 74, 1,500 of 1,800 pieces), tier ladder, 'Here's the problem:' twist with MISSES stamps, tale of the tape, 37.5 s, loop question matched to frame 0. Variety: night street ring (new arena), music seed 17, CLASH! gag with impact + short whoosh.
