@@ -90,3 +90,16 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-22 am | 10 scream to power up | 1233 | 50% | 78.4% | 8 | 0 | 0 | 1 |
 
 2026-12-22 morning note (ep 17): fresh Windsor 14-day read (no cache) is unchanged from last night and still lists only 01-10 (11-16 not reported yet). Leaders: ep 10 (78.4% avg viewed) and ep 09 (77.0%); ep 08 (the only versus with data) 53% engaged, 70.2% viewed, 1 comment. Worst still ep 06 (45.3%). Applied: a famous 'strongest human' debate (Toji vs Yoriichi), hook 1.9 s over both corners squaring off with on-screen stake ('LARGE TOWN vs. MULTI-CITY BLOCK'), counters on every number (chapter 74, 1,500 of 1,800 pieces), tier ladder, 'Here's the problem:' twist with MISSES stamps, tale of the tape, 37.5 s, loop question matched to frame 0. Variety: night street ring (new arena), music seed 17, CLASH! gag with impact + short whoosh.
+
+| 2026-12-22 pm | 01 never cut your hair | 1389 | 54% | 67.5% | 21 | 0 | 0 | 1 |
+| 2026-12-22 pm | 02 run like an anime ninja | 1220 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-22 pm | 03 everyone turns invisible | 1199 | 51% | 65.1% | 9 | 0 | 0 | 1 |
+| 2026-12-22 pm | 04 carry a giant anime sword | 1367 | 44% | 61.8% | 13 | 0 | 0 | 3 |
+| 2026-12-22 pm | 05 everyone can fly | 1323 | 50% | 64.3% | 15 | 0 | 0 | 2 |
+| 2026-12-22 pm | 06 pilot a giant battle robot | 1211 | 45% | 45.3% | 10 | 0 | 0 | 0 |
+| 2026-12-22 pm | 07 everyone can shrink | 1134 | 49% | 72.7% | 8 | 0 | 0 | 0 |
+| 2026-12-22 pm | 08 versus gojo vs itachi | 1204 | 53% | 70.2% | 15 | 1 | 0 | 1 |
+| 2026-12-22 pm | 09 everyone can freeze time | 1111 | 47% | 77.0% | 18 | 1 | 0 | 1 |
+| 2026-12-22 pm | 10 scream to power up | 1233 | 50% | 78.4% | 8 | 0 | 0 | 1 |
+
+2026-12-22 afternoon note (ep 18): Windsor 14-day read (cache ~3.8 h old) unchanged from this morning, still only 01-10 listed. Leaders: ep 10 (78.4% avg viewed) and ep 09 freeze time (77.0%, the best superpower episode, 1 comment); best engaged% ep 01 (54%); worst ep 06 (45.3%). Applied ep 09/10 recipe: everyday superpower with a personal stake, hook 2.0 s, frame 0 mid-swim down a flooded street with on-screen number stake ('15 GALLONS A MINUTE?!'), 'your chest will hate it' tease at ~4.8 s, 'Bad news:' twist with burst + impact, a counter on every number, 36.2 s, loop question matched to frame 0. Variety: underwater palettes (aqua street, top-down pool = new camera style, green lake, turquoise reef, dry sunset kitchen), BLUB! gag with whoosh + bubble burst + sparkle, music seed 18. Numbers: water ~800x denser than air and holds far less oxygen (AMNH: ~95% less, i.e. ~20x; Morris textbook says up to 50x, so 'about twenty' is conservative); fish gills extract ~75%, twice what lungs take (AMNH). Estimate: 1 MET = 3.5 mL O2/kg/min x 70 kg = 245 mL/min; water at 8 mg/L O2 (USGS summer surface) = 5.6 mL/L, x 75% = 4.2 mL/L -> ~58 L (15 gal) a minute = ~58 kg (128 lb).
