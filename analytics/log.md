@@ -66,3 +66,15 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-21 pm | 07 everyone can shrink | 1015 | 49% | 67.5% | 7 | 0 | 0 | 0 |
 
 2026-12-21 afternoon note (ep 15): Windsor 14-day read (cache ~3.8 h old) unchanged, still only 01-07 (08-14 not reported yet). Best engaged% ep 01 (54%, personal everyday premise), best avg viewed ep 02 (70.6%, fast number-led), worst ep 06 (43.3%, slow big-spectacle setup). Applied: personal everyday stake (a beach trip), frame 0 mid-action (hero ripping out of a teleport beam onto a beach) with on-screen number stake ("LANDING AT 1,600 MPH"), "physics has bad news" tease by ~5 s, "Science says no:" twist, counters (795 MPH [1,279 KM/H] town spin at 40 deg N, 1,600 MPH [2,570 KM/H] landing) and a 2X-speed-of-sound fact (761 mph), 32.9 s, loop question ending matched to frame 0. Variety: night town + midday beach palette, overhead and space/globe shots (new camera styles), ZAP! gag with zip + sparkle, music seed 15. Sources: Almanac (795 mph at 40 deg), Space.com (1,037 mph equator), Live Science (761 mph sound).
+| 2026-12-21 eve | 01 never cut your hair | 1389 | 54% | 67.5% | 21 | 0 | 0 | 1 |
+| 2026-12-21 eve | 02 run like an anime ninja | 1220 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-21 eve | 03 everyone turns invisible | 1199 | 51% | 65.1% | 9 | 0 | 0 | 1 |
+| 2026-12-21 eve | 04 carry a giant anime sword | 1367 | 44% | 61.8% | 13 | 0 | 0 | 3 |
+| 2026-12-21 eve | 05 everyone can fly | 1323 | 50% | 64.3% | 15 | 0 | 0 | 2 |
+| 2026-12-21 eve | 06 pilot a giant battle robot | 1211 | 45% | 45.3% | 10 | 0 | 0 | 0 |
+| 2026-12-21 eve | 07 everyone can shrink | 1134 | 49% | 72.7% | 8 | 0 | 0 | 0 |
+| 2026-12-21 eve | 08 versus gojo vs itachi | 1204 | 53% | 70.2% | 15 | 1 | 0 | 1 |
+| 2026-12-21 eve | 09 everyone can freeze time | 1111 | 47% | 77.0% | 18 | 1 | 0 | 1 |
+| 2026-12-21 eve | 10 scream to power up | 1233 | 50% | 78.4% | 8 | 0 | 0 | 1 |
+
+2026-12-21 evening note (ep 16): fresh Windsor 14-day read (no cache) now includes 08-10. New leaders: ep 10 (scream to power up, an anime trope with a personal stake and counters) has the best avg viewed yet, 78.4%, and ep 09 (freeze time) 77.0%; ep 08 (versus) 53% engaged and the 2nd comment ever. Ep 06 (robot) is still the worst at 45.3%. Best engaged% still ep 01 (54%). Applied ep 10's recipe: an anime trope with a personal stake (a hundred-punch rush), number-led lines with a counter on every number, frame 0 mid punch-rush at the lens with on-screen stake ("270 MPH FISTS?!"), hook 2.1 s, "science has bad news" tease by ~5 s, "Plot twist:" reveal, 36.6 s, loop question matched to frame 0. Variety: mint-teal midday park opening, night bedroom, gym, dusk street, night power yard, overhead cyclist grid (new camera style), POW! gag with whoosh+thud, music seed 16. Numbers: Guinness record 490 full-extension punches/min (~8/s); fist 4 ft out and back x100/s = 400 ft/s ~270 mph [434 km/h]; arm ~5.7% of body weight (150 lb man), so at least ~2.4 MW (rough lower-bound estimate) = ~960 sprint cyclists at 2,500 W (UCI); 10 s = ~5,700 kcal, about 3 days at FDA's 2,000-cal guide.
