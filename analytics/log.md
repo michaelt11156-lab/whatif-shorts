@@ -235,3 +235,36 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 2026-12-27 afternoon note (ep 33): Windsor 14-day read (cache ~3.8 h old) identical to last night's rows (01-25 reported; 26-32 not in yet), so no new rows. Leaders unchanged: ep 22 food mountain (163.1% avg viewed), ep 12 toast (113.9%), ep 09 freeze time (77.7%, 1 comment), ep 10 scream (76.7%), ep 21 super jump (76.2%): everyday 'it happens to YOU' premises with one personal number and a loop shot matched to frame 0. Applied: an everyday superpower with a pet-owner stake (everyone can talk to animals: animals don't speak in sentences; the average dog responds to about 89 words, range 15-215, from 165 dogs; adult cats mostly save their meows for people), hook 1.98 s with frame 0 = dog's-eye close-up of the dog telling the hero 'WE NEED TO TALK.' plus 'DOGS GET ONLY ~89 WORDS', 'science has bad news' at ~4.8 s, 'Bad news:' twist with dutch-angle red burst + impact, counter (0-89 WORDS), word cards (COME, DOWN, ROLL OVER), 33.3 s, loop shot = frame 0 framing with the cat's '...WE NEED TO TALK.' right before it. Variety: golden-morning park with pond (new palette), low dog's-eye camera (new style), birds-on-a-wire worm's-eye shot, cyan translation bubbles and waves (new power effect), purple night living room; WOOF! gag x3 (whoosh, whoosh, boing); music seed 33. Numbers: Dalhousie University news, Dec 17 2021 (Reeve & Jacques, Applied Animal Behaviour Science): dogs responded to 15-215 words and phrases, average 89, 165 dogs, 'come', 'roll over', 'down' among top responses. ASPCA 'Meowing and Yowling': 'adult cats don't actually meow at each other, just at people'; Discover Magazine (Jan 2026, Carly Moody, UC Davis) says the evidence is thin, so narration says 'mostly'.
 
 2026-12-27 evening note (ep 34): Windsor read FAILED (Windsor.ai's daily YouTube API quota used up; resets at midnight PT), so no new rows; working from the 12-26 evening rows. Leaders unchanged: ep 22 food mountain (163.1% avg viewed), ep 12 toast (113.9%), ep 09/10 (~77%), ep 21 super jump (76.2%): everyday 'it happens to YOU' premises with one personal number and a loop shot matched to frame 0. Applied: an everyday anime trope with one comic personal number (the dramatic hair-blowing wind entrance: hair-whipping wind is a 'strong breeze', about 25 mph [40 km/h], when 'umbrellas are used with difficulty'; indoors you'd need a leaf blower, up to ~100 dB, louder than a ~95 dB motorcycle), hook 1.87 s with frame 0 = hero mid-wind-entrance on his front path plus 'LOUDER THAN A MOTORCYCLE?', 'physics has bad news' at ~4.9 s, 'Here's the problem:' twist with dutch-angle red burst + impact, counters (0-25 MPH with km/h, 0-100 dB) and decibel bars (talking 50, motorcycle 95, leaf blower up to 100), 34.9 s, loop shot = frame 0 framing. Variety: windy autumn palette (orange trees, blowing leaves, curly gust lines: new), worm's-eye 'final boss' trash-day shot with boss HP bar (new), classroom, smoothie bar (new), grey windy park with umbrella, dust close-up, living room with leaf blower (new); FWOOSH! gag x3 with whoosh; music seed 34. Numbers: NWS Miami Beaufort scale and Royal Meteorological Society: force 6 'Strong Breeze' 25-31 mph, 'umbrellas used with difficulty'; AP via ABC News 'The problem with leaf blowers': gas blowers 'as high as 100 decibels at the source', motorcycle about 95, conversation about 50. 'Hair-whipping needs ~25 mph' is our framing (said as 'about').
+
+| date read | episode | views | engaged% | avg % viewed | likes | comments | shares | subs |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 morn | 01 never cut your hair | 1395 | 54% | 67.6% | 21 | 0 | 0 | 1 |
+| 2026-12-28 morn | 02 run like an anime ninja | 1221 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-28 morn | 03 everyone turns invisible | 1201 | 51% | 65.1% | 9 | 0 | 0 | 1 |
+| 2026-12-28 morn | 04 everyone can fly | 1342 | 50% | 64.2% | 15 | 0 | 0 | 2 |
+| 2026-12-28 morn | 05 giant anime sword | 1375 | 44% | 61.5% | 13 | 0 | 0 | 3 |
+| 2026-12-28 morn | 06 giant anime robot | 1231 | 45% | 45.1% | 12 | 0 | 0 | 0 |
+| 2026-12-28 morn | 07 shrink to ant size | 1278 | 49% | 72.2% | 9 | 0 | 0 | 0 |
+| 2026-12-28 morn | 09 freeze time | 1262 | 47% | 77.7% | 20 | 1 | 0 | 1 |
+| 2026-12-28 morn | 10 screaming powers you up | 1314 | 51% | 76.7% | 8 | 0 | 0 | 1 |
+| 2026-12-28 morn | 08 versus gojo vs itachi | 1246 | 53% | 69.3% | 15 | 2 | 0 | 1 |
+| 2026-12-28 morn | 12 toast in your mouth | 1404 | 55% | 113.9% | 10 | 0 | 0 | 1 |
+| 2026-12-28 morn | 11 versus madara vs ainz | 932 | 50% | 56.1% | 4 | 0 | 0 | 0 |
+| 2026-12-28 morn | 13 lift a car | 1224 | 53% | 66.0% | 9 | 0 | 0 | 2 |
+| 2026-12-28 morn | 15 everyone can teleport | 1177 | 47% | 66.6% | 6 | 0 | 0 | 0 |
+| 2026-12-28 morn | 16 hundred punches a second | 1138 | 61% | 60.9% | 17 | 1 | 0 | 2 |
+| 2026-12-28 morn | 14 versus naruto vs ichigo | 1157 | 52% | 50.5% | 7 | 0 | 0 | 0 |
+| 2026-12-28 morn | 18 breathe underwater | 1065 | 53% | 59.1% | 7 | 0 | 0 | 2 |
+| 2026-12-28 morn | 17 versus toji vs yoriichi | 495 | 54% | 53.5% | 2 | 1 | 0 | 0 |
+| 2026-12-28 morn | 19 giant anime spike hair | 722 | 46% | 51.3% | 6 | 0 | 0 | 1 |
+| 2026-12-28 morn | 21 everyone can super jump | 985 | 48% | 76.1% | 9 | 0 | 0 | 1 |
+| 2026-12-28 morn | 20 versus zoro vs kenpachi | 16 | 38% | 44.8% | 1 | 0 | 0 | 0 |
+| 2026-12-28 morn | 22 anime food mountain | 766 | 49% | 163.1% | 9 | 0 | 0 | 0 |
+| 2026-12-28 morn | 25 anime sweat drop | 1061 | 58% | 69.0% | 9 | 0 | 0 | 0 |
+| 2026-12-28 morn | 23 versus saitama vs mob | 974 | 53% | 60.0% | 4 | 0 | 0 | 0 |
+| 2026-12-28 morn | 24 everyone has super hearing | 1096 | 50% | 65.0% | 11 | 1 | 0 | 0 |
+| 2026-12-28 morn | 26 versus all might vs might guy | 110 | 31% | 62.7% | 2 | 1 | 0 | 0 |
+| 2026-12-28 morn | 27 nobody ever needed sleep | 1016 | 54% | 78.4% | 14 | 0 | 0 | 2 |
+| 2026-12-28 morn | 28 anime energy blasts | 801 | 52% | 76.3% | 6 | 0 | 0 | 1 |
+
+2026-12-28 morning note (ep 35): fresh Windsor 14-day read (no cache) now lists 01-28 (29-34 not in yet). New: ep 27 no sleep 1016 views, 78.4% viewed (best non-food recent); ep 28 energy blasts 801 views, 76.3%; ep 26 All Might vs Might Guy only 110 views (like ep 20 Zoro vs Kenpachi at 16: the versus slot has had two stalled tests). Versus leaders still ep 08 Gojo vs Itachi (69.3%, 2 comments: famous names + hax twist) and ep 23 Saitama vs Mob (60.0%). Applied: a famous close debate between two human-level swordsmen (Levi vs King Bradley) with a perception-hax twist (Ultimate Eye), 32.8 s, hook 1.89 s, frame 0 = vs_title + both fighters squaring off + 'NO HEALING. ONE LIFE.', loop shot = frame 0. Variety: bright daytime street ring (new for versus), music seed 35, BOOM!/CLASH! shouts, 'Here's the problem:' twist. VS Battles Wiki pages could not be fetched this run (site client errors), so no VSBW tier was shown or spoken; feats come from the series wikis.
