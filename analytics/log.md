@@ -272,3 +272,37 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 2026-12-28 afternoon note (ep 36): Windsor 14-day read (cache ~3.8 h old) identical to this morning's rows (01-28 reported; 29-35 not in yet), so no new rows. Leaders unchanged: ep 22 food mountain (163.1% avg viewed), ep 12 toast (113.9%), ep 27 no sleep (78.4%), ep 09 freeze time (77.7%, 1 comment), ep 21 super jump (76.1%): everyday 'it happens to YOU' premises with one personal number and a loop shot matched to frame 0. Applied: an everyday superpower with a personal stake (everyone has perfect memory: every cringe moment forever), hook 1.96 s with frame 0 = hero in the snow with memory snapshots swirling around his head plus 'EVERY CRINGE MOMENT. FOREVER.', 'science has bad news' starting ~4.8 s, 'Bad news:' twist with dutch-angle red burst + impact, counters (0-50 PEOPLE on a memory-lab wall, WON 2 OF 8 scoreboard), key-mixup payoff, 36.8 s, loop shot = frame 0. Variety: snowy winter-dusk palette (new), purple-pink sky, polaroid memory snapshots as the power effect (new), classroom, kitchen dinner, memory lab (new), night porch with wrong-key close-up (new), KEEP/FORGET sign crowd; SNAP! gag x3 with whoosh_short + sparkle (new gag sound); music seed 36. Numbers: Scientific American 'The Discovery of Super Memories' (McGaugh/LePort lab): 'only about 50 HSAM subjects' identified; HSAM subjects beat controls in 'only two of eight tests' (names with faces, visual objects); the first subject studied 'has trouble remembering which of her keys go into which lock' and 'makes lists'; LePort et al. 2012 (PubMed 22652113): performance 'comparable to... controls on most standard laboratory memory tests'. '300 pages' in the classroom gag is fiction, not a claim.
 
 2026-12-28 evening note (ep 37): the Windsor 14-day read failed (Windsor.ai's daily YouTube API quota was used up; it resets at midnight Pacific), so no rows were added or refreshed. Applied the standing leaders (ep 22 food mountain, ep 12 toast, ep 27 no sleep: everyday 'it happens to YOU' premises, one personal number, loop shot = frame 0). Episode: cherry-blossom confessions ('What if love needed cherry blossoms?'), hook 1.89 s, frame 0 = hero mid-bow with a love letter under a giant cherry tree with a pink burst and the crowd gasping, plus 'ONE WEEK A YEAR TO CONFESS'; 'botany has bad news' from ~5.5 s; 'Here's the problem:' twist with dutch-angle crimson burst + impact; counters DAY 1-10 (calendar), -1 to -5 DAYS (storm), 0-365 DAYS TO WAIT; 36.4 s; loop shot = frame 0. Variety: bright spring-day pink palette (new after ep 36's snowy dusk), heartbeat THUMP! gag x3 (impact + thud), park/bakery/bus stop/mirror/high-angle snaking queue/storm/sunset bare tree, music seed 37. Numbers: National Geographic 'yoshino-cherry-blossoms-cloning' (Mar 2026): Yoshinos propagated since the original are 'identical to that one', 'essentially one tree'; UMD Extension 'short life of cherry blossoms': 'typical lifespan of the flowers is only 7-10 days'; hot, rainy, windy or stormy weather 'can shorten the blooming period by 3-5 days' (citing NPS).
+
+| 2026-12-29 morn | 02 run like an anime ninja | 1221 | 48% | 70.6% | 19 | 0 | 0 | 2 |
+| 2026-12-29 morn | 03 everyone turns invisible | 1201 | 51% | 65.1% | 9 | 0 | 0 | 1 |
+| 2026-12-29 morn | 01 never cut your hair | 573 | 57% | 61.1% | 15 | 0 | 0 | 1 |
+| 2026-12-29 morn | 04 everyone can fly | 1342 | 50% | 64.2% | 15 | 0 | 0 | 2 |
+| 2026-12-29 morn | 05 giant anime sword | 1375 | 44% | 61.5% | 13 | 0 | 0 | 3 |
+| 2026-12-29 morn | 06 giant anime robot | 1232 | 45% | 45.1% | 12 | 0 | 0 | 0 |
+| 2026-12-29 morn | 07 shrink to ant size | 1278 | 49% | 72.2% | 9 | 0 | 0 | 0 |
+| 2026-12-29 morn | 09 freeze time | 1262 | 47% | 77.7% | 20 | 1 | 0 | 1 |
+| 2026-12-29 morn | 10 scream power up | 1316 | 51% | 76.7% | 8 | 0 | 0 | 1 |
+| 2026-12-29 morn | 08 versus gojo vs itachi | 1246 | 53% | 69.3% | 15 | 2 | 0 | 1 |
+| 2026-12-29 morn | 13 toast in your mouth | 1405 | 55% | 113.9% | 10 | 0 | 0 | 1 |
+| 2026-12-29 morn | 11 versus madara vs ainz | 932 | 50% | 56.1% | 4 | 0 | 0 | 0 |
+| 2026-12-29 morn | 12 lift a car | 1224 | 53% | 66.0% | 9 | 0 | 0 | 2 |
+| 2026-12-29 morn | 15 everyone can teleport | 1177 | 47% | 66.6% | 6 | 0 | 0 | 0 |
+| 2026-12-29 morn | 16 hundred punches a second | 1138 | 61% | 60.9% | 17 | 1 | 0 | 2 |
+| 2026-12-29 morn | 14 versus naruto vs ichigo | 1157 | 52% | 50.5% | 7 | 0 | 0 | 0 |
+| 2026-12-29 morn | 18 breathe underwater | 1067 | 53% | 59.2% | 7 | 0 | 0 | 2 |
+| 2026-12-29 morn | 17 versus toji vs yoriichi | 495 | 54% | 53.5% | 2 | 1 | 0 | 0 |
+| 2026-12-29 morn | 19 giant anime spike hair | 724 | 46% | 51.5% | 6 | 0 | 0 | 1 |
+| 2026-12-29 morn | 21 everyone can super jump | 985 | 48% | 76.1% | 9 | 0 | 0 | 1 |
+| 2026-12-29 morn | 20 versus zoro vs kenpachi | 16 | 38% | 44.8% | 1 | 0 | 0 | 0 |
+| 2026-12-29 morn | 22 anime food mountain | 767 | 49% | 162.9% | 9 | 0 | 0 | 0 |
+| 2026-12-29 morn | 25 anime sweat drop | 1067 | 58% | 68.8% | 9 | 0 | 0 | 0 |
+| 2026-12-29 morn | 23 versus saitama vs mob | 978 | 53% | 60.2% | 4 | 0 | 0 | 1 |
+| 2026-12-29 morn | 24 everyone has super hearing | 1104 | 50% | 65.2% | 11 | 1 | 0 | 0 |
+| 2026-12-29 morn | 26 versus all might vs might guy | 147 | 32% | 57.1% | 2 | 1 | 0 | 0 |
+| 2026-12-29 morn | 27 nobody ever needed sleep | 1036 | 53% | 78.4% | 14 | 0 | 0 | 3 |
+| 2026-12-29 morn | 28 anime energy blasts | 859 | 52% | 76.8% | 9 | 0 | 0 | 1 |
+| 2026-12-29 morn | 29 versus tanjiro vs dio | 341 | 48% | 41.2% | 3 | 0 | 0 | 1 |
+| 2026-12-29 morn | 30 everyone has x-ray vision | 1056 | 56% | 72.3% | 10 | 0 | 0 | 1 |
+| 2026-12-29 morn | 31 giant anime eyes | 960 | 52% | 80.0% | 12 | 1 | 0 | 1 |
+
+2026-12-29 morning note (ep 38): fresh Windsor 14-day read (no cache) now lists 01-31 (32-37 not in yet). New: ep 29 Tanjiro vs DIO only 341 views, 41.2% viewed (third stalled versus test after eps 20 and 26); ep 30 x-ray vision 1056 views, 72.3%; ep 31 giant anime eyes 960 views, 80.0% (best non-food recent, 1 comment). The versus slot keeps trailing the what-if slots; its leader is still ep 08 Gojo vs Itachi (69.3%, 2 comments: famous names + a hax twist). Applied: a hax-beats-power debate with two widely known 'strongest' espers (Accelerator vs Tatsumaki), hook 1.64 s ('Accelerator or Tatsumaki?'), tease 'But one rule ruins her' by ~7 s, frame 0 = vs_title + both fighters squaring off + 'ONE RULE DECIDES IT', 36.5 s, loop shot = frame 0 (1.9 s). Variety: waterfront pier ring at purple twilight over the sea (new arena), hillside base-lift shot, WHAM! shout x3 (new gag word for versus), 'Here's the problem:' twist with a dutch-angle red burst, music seed 38. VS Battles Wiki: only Accelerator's page loaded (Tatsumaki, Sukuna, Meruem, Hisoka, Kakashi, Escanor, Killua failed), so Tatsumaki is judged on canon feats.
