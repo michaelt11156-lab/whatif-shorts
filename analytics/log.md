@@ -304,9 +304,45 @@ Retention, episode 01: 117% at 1% (replays), 107% at 10%, 95% at 15%, 82% at 25%
 | 2026-12-29 morn | 29 versus tanjiro vs dio | 341 | 48% | 41.2% | 3 | 0 | 0 | 1 |
 | 2026-12-29 morn | 30 everyone has x-ray vision | 1056 | 56% | 72.3% | 10 | 0 | 0 | 1 |
 | 2026-12-29 morn | 31 giant anime eyes | 960 | 52% | 80.0% | 12 | 1 | 0 | 1 |
+| 2026-12-30 morn | 01 never cut your hair | 28 | 46% | 57.8% | 2 | 0 | 0 | 0 |
+| 2026-12-30 morn | 02 run like an anime ninja | 172 | 58% | 52.8% | 8 | 0 | 0 | 0 |
+| 2026-12-30 morn | 03 everyone turns invisible | 62 | 39% | 56.4% | 2 | 0 | 0 | 0 |
+| 2026-12-30 morn | 04 carry a giant anime sword | 1375 | 44% | 61.5% | 13 | 0 | 0 | 3 |
+| 2026-12-30 morn | 05 everyone can fly | 1342 | 50% | 64.2% | 15 | 0 | 0 | 2 |
+| 2026-12-30 morn | 06 pilot a giant battle robot | 1232 | 45% | 45.1% | 12 | 0 | 0 | 0 |
+| 2026-12-30 morn | 07 everyone can shrink | 1278 | 49% | 72.2% | 9 | 0 | 0 | 0 |
+| 2026-12-30 morn | 08 versus gojo vs itachi | 1246 | 53% | 69.3% | 15 | 2 | 0 | 1 |
+| 2026-12-30 morn | 09 everyone can freeze time | 1262 | 47% | 77.7% | 20 | 1 | 0 | 1 |
+| 2026-12-30 morn | 10 scream to power up | 1316 | 51% | 76.7% | 8 | 0 | 0 | 1 |
+| 2026-12-30 morn | 11 versus madara vs ainz | 932 | 50% | 56.1% | 4 | 0 | 0 | 0 |
+| 2026-12-30 morn | 12 everyone can lift a car | 1224 | 53% | 66.0% | 9 | 0 | 0 | 2 |
+| 2026-12-30 morn | 13 toast in your mouth | 1405 | 55% | 113.9% | 10 | 0 | 0 | 1 |
+| 2026-12-30 morn | 14 versus naruto vs ichigo | 1157 | 52% | 50.5% | 7 | 0 | 0 | 0 |
+| 2026-12-30 morn | 15 everyone can teleport | 1177 | 47% | 66.6% | 6 | 0 | 0 | 0 |
+| 2026-12-30 morn | 16 hundred punches a second | 1138 | 61% | 60.9% | 17 | 1 | 0 | 2 |
+| 2026-12-30 morn | 17 versus toji vs yoriichi | 495 | 54% | 53.5% | 2 | 1 | 0 | 0 |
+| 2026-12-30 morn | 18 everyone can breathe underwater | 1067 | 53% | 59.2% | 7 | 0 | 0 | 2 |
+| 2026-12-30 morn | 19 giant anime spike hair | 725 | 46% | 51.5% | 6 | 0 | 0 | 1 |
+| 2026-12-30 morn | 20 versus zoro vs kenpachi | 19 | 42% | 45.0% | 1 | 0 | 0 | 0 |
+| 2026-12-30 morn | 21 everyone can super jump | 986 | 48% | 76.1% | 9 | 0 | 0 | 1 |
+| 2026-12-30 morn | 22 anime food mountain | 769 | 49% | 162.9% | 10 | 0 | 0 | 0 |
+| 2026-12-30 morn | 23 versus saitama vs mob | 983 | 53% | 60.2% | 4 | 0 | 0 | 1 |
+| 2026-12-30 morn | 24 everyone has super hearing | 1109 | 50% | 65.3% | 12 | 1 | 0 | 0 |
+| 2026-12-30 morn | 25 anime sweat drop | 1070 | 58% | 68.8% | 9 | 0 | 0 | 0 |
+| 2026-12-30 morn | 26 versus all might vs might guy | 157 | 32% | 57.4% | 3 | 1 | 0 | 0 |
+| 2026-12-30 morn | 27 nobody ever needed sleep | 1040 | 53% | 78.3% | 14 | 0 | 0 | 3 |
+| 2026-12-30 morn | 28 anime energy blasts | 972 | 51% | 77.3% | 12 | 0 | 0 | 1 |
+| 2026-12-30 morn | 29 versus tanjiro vs dio | 410 | 50% | 43.2% | 4 | 0 | 0 | 1 |
+| 2026-12-30 morn | 30 everyone has x-ray vision | 1101 | 55% | 73.0% | 12 | 0 | 0 | 1 |
+| 2026-12-30 morn | 31 giant anime eyes | 1210 | 52% | 80.9% | 18 | 1 | 0 | 1 |
+| 2026-12-30 morn | 32 versus guts vs alucard | 138 | 33% | 45.2% | 3 | 0 | 0 | 0 |
+| 2026-12-30 morn | 33 everyone can talk to animals | 508 | 45% | 58.4% | 4 | 0 | 0 | 0 |
+| 2026-12-30 morn | 34 dramatic wind entrance | 6 | 67% | 42.3% | 0 | 0 | 0 | 0 |
 
 2026-12-29 morning note (ep 38): fresh Windsor 14-day read (no cache) now lists 01-31 (32-37 not in yet). New: ep 29 Tanjiro vs DIO only 341 views, 41.2% viewed (third stalled versus test after eps 20 and 26); ep 30 x-ray vision 1056 views, 72.3%; ep 31 giant anime eyes 960 views, 80.0% (best non-food recent, 1 comment). The versus slot keeps trailing the what-if slots; its leader is still ep 08 Gojo vs Itachi (69.3%, 2 comments: famous names + a hax twist). Applied: a hax-beats-power debate with two widely known 'strongest' espers (Accelerator vs Tatsumaki), hook 1.64 s ('Accelerator or Tatsumaki?'), tease 'But one rule ruins her' by ~7 s, frame 0 = vs_title + both fighters squaring off + 'ONE RULE DECIDES IT', 36.5 s, loop shot = frame 0 (1.9 s). Variety: waterfront pier ring at purple twilight over the sea (new arena), hillside base-lift shot, WHAM! shout x3 (new gag word for versus), 'Here's the problem:' twist with a dutch-angle red burst, music seed 38. VS Battles Wiki: only Accelerator's page loaded (Tatsumaki, Sukuna, Meruem, Hisoka, Kakashi, Escanor, Killua failed), so Tatsumaki is judged on canon feats.
 
 2026-12-29 afternoon note (ep 39): Windsor 14-day read (cache ~3.8 h old) identical to this morning's rows (01-31 reported; 32-38 not in yet), so no new rows. Leaders unchanged: ep 13 toast (113.9% avg viewed, best engaged 55%), ep 22 food mountain (162.9%), ep 31 giant eyes (80.0%), ep 27 no sleep (78.4%), ep 09 freeze time (77.7%): everyday 'it happens to YOU' premises with one personal number and a loop shot matched to frame 0. Applied: everyday superpower with personal stakes (everyone has a dog's nose: the whole bus smells your lunch, mom finds the hidden cookie), hook 1.80 s ('What if everyone had a dog's nose?') with frame 0 = hero mid-sniff with five smell trails pouring into his glowing nose, socks orbiting, plus 'EVERY GYM SOCK IN TOWN'; 'science has bad news' from ~4.9 s; 'Plot twist:' with dutch-angle red burst + impact; counters 0-300 MILLION receptors, 0-6 MILLION (you), 0-1,000,000 GAL [3.8 MILLION L], 1-40x brain; 35.4 s; loop shot = frame 0 (1.3 s). Variety: golden autumn-afternoon palette with orange/red trees and falling leaves (new), side-on school bus + bus interior, cut-away three-room house with a camera pan (new), top-down Olympic pools (new), blocky dog (new), SNIFF! gag x3 with a new synthesized sniff effect, music seed 39. Numbers: PBS NOVA 'Dogs' Dazzling Sense of Smell' and '6 stinking cool facts about dog noses' (2022): 'up to 300 million olfactory receptors... compared to about six million in us'; 'a teaspoon of sugar in a million gallons of water, or two Olympic-sized pools worth' (Horowitz, Inside of a Dog); the smell part of a dog's brain is 'proportionally speaking, 40 times greater than ours'. 'Three rooms away' and the sock flood are gags, not claims.
 
 2026-12-29 evening note (ep 40): Windsor get_data failed ("daily YouTube API quota of Windsor.ai is used up", resets at midnight PT), so no new rows this run. Went on this afternoon's leaders (ep 13 toast, ep 22 food mountain, ep 31 giant eyes, ep 27 no sleep: everyday 'it happens to YOU' premises, one personal number, loop shot matched to frame 0). Applied: anime transformation-spin trope with personal stakes (late for school, the dinner rush, the big game), hook 1.76 s ('What if you had to spin to transform?') with frame 0 = hero mid-spin in a pink light column with spiral ribbons plus '342 SPINS PER MINUTE?!'; tease 'Science hates it' at ~2.8 s; 'Bad news:' twist with dutch-angle red burst + impact; counters 0-342 SPINS PER MINUTE and 0-115 NONSTOP SPINS, a 115-vs-342 bar chart, faceplant payoff; 35.7 s; loop shot = frame 0 (1.5 s). Variety: snowy winter dusk palette (new), bedroom, kitchen, stadium bleachers, frozen pond rink (new), gentle orbit-sway hook camera, TWIRL! gag x3, music seed 40. Numbers: Guinness World Records 'Fastest spin on ice skates': 342 RPM, Olivia Oliver (Canada), Warsaw, 19 Jan 2015; Guinness 'Most continuous upright spins - ice skating': 115, Lucinda Ruh, 3 Apr 2003 (Wikipedia says 105; the GWR figure is used). 'One minute of transforming' at record speed = 342 turns, about 3x 115.
+
+2026-12-30 morning note (ep 41): fresh Windsor 14-day read (no cache) now lists 01-34 (35-40 not in yet). New: ep 32 Guts vs Alucard only 138 views, 45.2% viewed (fourth stalled versus test after eps 20, 26, 29); ep 33 talk to animals 508 views, 58.4%; ep 34 wind entrance 6 views (just entering its test). Leaders unchanged: ep 13 toast (113.9%), ep 22 food mountain (162.9%), ep 31 giant eyes (80.9%), ep 27 no sleep (78.3%), ep 09 freeze time (77.7%). Versus leader is still ep 08 Gojo vs Itachi (1246 views, 69.3%, 2 comments): very famous names plus a hax twist. Applied: two of the most famous names in one of the most argued same-series debates (Jotaro vs Giorno, time stop vs Requiem's 'return to zero'), hook 1.93 s ('Who wins: Jotaro or Giorno?'), frame 0 = vs_title + both corners squaring off + 'TIME STOP VS TIME RESET', 'Here's the problem:' twist with a dutch-angle red burst at ~24 s, loop question 'Or can five frozen seconds save Jotaro?', 37.8 s, loop shot = frame 0 (1.8 s). Variety: new arena (town-square ring under a blocky clock tower, teal overcast afternoon; frozen grey-violet palette for stopped time), telephoto clock-tower shot, rewind icon and death-loop arrow, SMASH! shout x3, music seed 41.
